@@ -152,3 +152,4 @@ genboost_store/
 - Back up `genboost.db` daily.
 - For 10k+ users, consider moving to PostgreSQL (replace the helper in `database/db.py`).
 - Set webhook mode (instead of polling) behind a reverse proxy if you have a public HTTPS endpoint.
+"# GenBoostYT-Store" 
